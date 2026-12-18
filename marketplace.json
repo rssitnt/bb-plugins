@@ -1,0 +1,117 @@
+{
+  "$schema": "https://getbb.app/schemas/marketplace-v2.schema.json",
+  "schemaVersion": 2,
+  "name": "rssitnt-plugins",
+  "displayName": "BB Plugins (RU & Fallback)",
+  "description": "Внешние плагины для BB 0.52+: ошибки на русском, автоматическая смена модели при сбое, настройка интерфейса и баннер фактической модели.",
+  "plugins": [
+    {
+      "id": "ru-errors",
+      "displayName": "Ошибки на русском",
+      "description": "Переводит технические ошибки чата и всплывающие уведомления об ошибках на понятный русский язык, оставляя детали в кнопке «Подробности».",
+      "icon": "Languages",
+      "category": "thread-content",
+      "tags": [
+        "russian",
+        "errors",
+        "i18n",
+        "ui"
+      ],
+      "updatedAt": "2026-12-18T19:12:19Z",
+      "author": {
+        "name": "rssitnt",
+        "github": "rssitnt",
+        "url": "https://github.com/rssitnt/bb-plugins"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/rssitnt/bb-plugins.git",
+          "subdir": "plugins/ru-errors",
+          "range": ">=0.4.0 <1.0.0",
+          "tagPrefix": "ru-errors-"
+        }
+      }
+    },
+    {
+      "id": "model-fallback",
+      "displayName": "Автосмена модели",
+      "description": "При сбое ответа автоматически переключает чат на следующую доступную модель из вашей цепочки и повторяет отправку.",
+      "icon": "RefreshCw",
+      "category": "agents-and-providers",
+      "tags": [
+        "fallback",
+        "models",
+        "retry",
+        "automation"
+      ],
+      "updatedAt": "2026-12-18T19:12:19Z",
+      "author": {
+        "name": "rssitnt",
+        "github": "rssitnt",
+        "url": "https://github.com/rssitnt/bb-plugins"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/rssitnt/bb-plugins.git",
+          "subdir": "plugins/model-fallback",
+          "range": ">=0.1.0 <1.0.0",
+          "tagPrefix": "model-fallback-"
+        }
+      }
+    },
+    {
+      "id": "hide-mode-menus",
+      "displayName": "Настройка интерфейса",
+      "description": "Позволяет скрыть лишние элементы окна, боковой панели, редактора и заголовка чата без изменения режимов доступа.",
+      "icon": "EyeOff",
+      "category": "themes-and-appearance",
+      "tags": [
+        "ui",
+        "cleanup",
+        "minimal",
+        "russian"
+      ],
+      "updatedAt": "2026-12-18T19:12:19Z",
+      "author": {
+        "name": "rssitnt",
+        "github": "rssitnt",
+        "url": "https://github.com/rssitnt/bb-plugins"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/rssitnt/bb-plugins.git",
+          "subdir": "plugins/hide-mode-menus",
+          "range": ">=0.5.0 <1.0.0",
+          "tagPrefix": "hide-mode-menus-"
+        }
+      }
+    },
+    {
+      "id": "actual-model-banner",
+      "displayName": "Реальная модель",
+      "description": "Показывает над полем ввода предупреждение, когда провайдер bb-harness фактически отвечает резервной моделью из автопереброса.",
+      "icon": "TriangleAlert",
+      "category": "thread-content",
+      "tags": [
+        "models",
+        "banner",
+        "fallback",
+        "russian"
+      ],
+      "updatedAt": "2026-12-18T19:12:19Z",
+      "author": {
+        "name": "rssitnt",
+        "github": "rssitnt",
+        "url": "https://github.com/rssitnt/bb-plugins"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/rssitnt/bb-plugins.git",
+          "subdir": "plugins/actual-model-banner",
+          "range": ">=0.1.0 <1.0.0",
+          "tagPrefix": "actual-model-banner-"
+        }
+      }
+    }
+  ]
+}

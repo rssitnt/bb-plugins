@@ -1,0 +1,32 @@
+{
+  "name": "bb-plugin-ru-errors",
+  "version": "0.4.1",
+  "description": "Перевод системных ошибок и технических уведомлений BB на понятный русский язык.",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.52.0",
+    "bbPluginSdk": ">=0.6.79 <0.7.0"
+  },
+  "bb": {
+    "name": "Ошибки на русском",
+    "description": "Переводит технические ошибки чата и всплывающие уведомления об ошибках на понятный русский язык.",
+    "branding": { "icon": "Languages" },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "files": ["server.ts", "app.tsx", "preview.tsx", "app.css", "dom.ts", "loader.ts", "state.ts", "fields.ts", "rules.ts", "dist", "README.md"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "bb plugin build ."
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.216",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "jsdom": "^26.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "bb-plugin-hide-mode-menus",
+  "version": "0.5.0",
+  "description": "Скрытие элементов интерфейса, группировка инструментов и сворачивание очереди сообщений.",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.52.0",
+    "bbPluginSdk": ">=0.6.79 <0.7.0"
+  },
+  "bb": {
+    "name": "Настройка интерфейса",
+    "description": "Выберите, что скрывать в окне, чате и редакторе. Режимы и права доступа не изменятся.",
+    "branding": { "icon": "EyeOff" },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "files": ["server.ts", "app.tsx", "preview.tsx", "app.css", "dom.ts", "state.ts", "fields.ts", "rules.ts", "group-tools.ts", "collapse-queue.ts", "labels.ts", "LICENSE-Minus", "LICENSE-i18n", "dist", "README.md"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "bb plugin build ."
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.216",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "jsdom": "^26.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.4"
+  }
+}

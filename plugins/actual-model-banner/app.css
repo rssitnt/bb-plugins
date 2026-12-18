@@ -1,0 +1,64 @@
+/* Warning banner above the composer, styled with BB theme tokens. */
+.amb-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 6px;
+  padding: 7px 10px;
+  border: 1px solid color-mix(in srgb, #e7af39 45%, var(--border, currentColor));
+  border-radius: 10px;
+  background: color-mix(in srgb, #e7af39 14%, var(--card, var(--background, transparent)));
+  color: var(--foreground, inherit);
+  font-size: 12px;
+  line-height: 1.35;
+  min-width: 0;
+}
+
+.amb-banner-dot {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #e7af39;
+  color: #221a05;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.amb-banner-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.amb-banner-close {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.75;
+}
+
+.amb-banner-close:hover,
+.amb-banner-close:focus-visible {
+  opacity: 1;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+
+.amb-banner-close:focus-visible {
+  outline: 2px solid #5489ec;
+  outline-offset: 1px;
+}

@@ -1,0 +1,34 @@
+{
+  "name": "bb-plugin-actual-model-banner",
+  "version": "0.1.1",
+  "description": "Показывает предупреждение над полем ввода, когда bb-harness фактически отвечает другой моделью из автопереброса.",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.52.0",
+    "bbPluginSdk": ">=0.6.79 <0.7.0"
+  },
+  "bb": {
+    "name": "Реальная модель",
+    "description": "Предупреждает над полем ввода, когда bb-harness отвечает моделью из автопереброса, а не выбранной.",
+    "branding": { "icon": "TriangleAlert" },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "files": ["server.ts", "app.tsx", "app.css", "contract.ts", "resolver.ts", "labels.ts", "dist", "README.md"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "python3 -B build.py"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.216",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "jsdom": "^26.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.4",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://getbb.app/schemas/plugins.schema.json",
+  "schemaVersion": 1,
+  "name": "rssitnt-plugins",
+  "plugins": [
+    {
+      "name": "ru-errors",
+      "source": "./plugins/ru-errors"
+    },
+    {
+      "name": "model-fallback",
+      "source": "./plugins/model-fallback"
+    },
+    {
+      "name": "hide-mode-menus",
+      "source": "./plugins/hide-mode-menus"
+    },
+    {
+      "name": "actual-model-banner",
+      "source": "./plugins/actual-model-banner"
+    }
+  ]
+}
