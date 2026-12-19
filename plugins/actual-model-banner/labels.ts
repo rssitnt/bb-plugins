@@ -5,7 +5,6 @@ export const MODEL_LABELS: Readonly<Record<string, string>> = Object.freeze({
   "openai-codex/gpt-6.3-astra": "Astra",
   "openai-codex/gpt-6.2-sol": "Sol",
   "openai-codex/gpt-6.2-astra": "Astra 6.2",
-  "google-ai-ultra/gemini-4-hydrogen": "Hydrogen",
   "google-ai-ultra/gemini-4-neon": "Neon",
   "bb-opencode-go-pool/opencode-go/deepseek-v4.1-flash": "DeepSeek",
   "bb-refuseless/deepseek-v4.1-flash-abliterated": "deepseek abl",

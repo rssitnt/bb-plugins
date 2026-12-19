@@ -28,7 +28,7 @@
   (`app.composer.customize` с `scopes: ["thread"]` и `banners` с `chrome: "bare"`).
   Плашка показывается только при `enabled !== false`, провайдере `bb-harness`,
   известной фактической модели и отличии от выбранной. Текст:
-  `Переброс модели · выбрана Astra → отвечает Hydrogen`.
+  `Переброс модели · выбрана Astra → отвечает Neon`.
 - Кнопка `×` скрывает плашку для текущей пары `(threadId, фактическая модель)` до
   следующей смены фактической модели. При возврате к выбранной модели плашка
   исчезает автоматически.
@@ -42,7 +42,6 @@
 | `openai-codex/gpt-6.3-astra` | Astra |
 | `openai-codex/gpt-6.2-sol` | Sol |
 | `openai-codex/gpt-6.2-astra` | Astra 6.2 |
-| `google-ai-ultra/gemini-4-hydrogen` | Hydrogen |
 | `google-ai-ultra/gemini-4-neon` | Neon |
 | `bb-opencode-go-pool/opencode-go/deepseek-v4.1-flash` | DeepSeek |
 | `bb-refuseless/deepseek-v4.1-flash-abliterated` | deepseek abl |

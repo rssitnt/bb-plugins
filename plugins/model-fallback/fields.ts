@@ -1,4 +1,4 @@
-export const FALLBACK_MODELS = "DeepSeek, Hydrogen, Astra";
+export const FALLBACK_MODELS = "DeepSeek, Neon, Astra";
 export const MAX_SWITCH_VALUES = ["1", "2", "3", "4"] as const;
 export type MaxSwitchValue = (typeof MAX_SWITCH_VALUES)[number];
 

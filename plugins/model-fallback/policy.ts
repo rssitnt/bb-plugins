@@ -96,7 +96,7 @@ const SWITCH_TEXT_PATTERN = /rate[\s_-]*limit|too\s+many\s+requests|\b429\b|over
 
 const KNOWN_HARNESS_FAMILIES: readonly { family: string; pattern: RegExp }[] = [
   { family: "deepseek", pattern: /deepseek/i },
-  { family: "hydrogen", pattern: /hydrogen|gemini/i },
+  { family: "neon", pattern: /neon|gemini/i },
   { family: "astra", pattern: /astra|codex|gpt/i },
 ];
 

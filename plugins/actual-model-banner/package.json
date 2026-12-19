@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-actual-model-banner",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Показывает предупреждение над полем ввода, когда bb-harness фактически отвечает другой моделью из автопереброса.",
   "type": "module",
   "engines": {
