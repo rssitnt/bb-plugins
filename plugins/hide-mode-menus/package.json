@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-hide-mode-menus",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Скрытие элементов интерфейса, группировка инструментов и сворачивание очереди сообщений.",
   "type": "module",
   "engines": {

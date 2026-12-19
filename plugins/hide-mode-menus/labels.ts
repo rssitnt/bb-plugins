@@ -12,7 +12,6 @@ const labels: Record<string, string[]> = {
   "Message actions": ["Nachrichtenaktionen", "Acciones del mensaje", "メッセージの操作", "메시지 작업", "Ações da mensagem", "Действия с сообщением", "Дії з повідомленням", "消息操作", "訊息操作"],
   "More footer actions": ["Weitere Aktionen der Fußzeile", "Más acciones del pie", "フッターのその他の操作", "추가 바닥글 작업", "Mais ações do rodapé", "Ещё действия в подвале", "Інші дії нижньої панелі", "更多页脚操作", "更多頁尾操作"],
   "New thread in this environment": ["Neuer Thread in dieser Umgebung", "Nuevo hilo en este entorno", "この環境に新しいスレッド", "이 환경에 새 스레드", "Nova conversa neste ambiente", "Новый тред в этом окружении", "Новий тред у цьому середовищі", "在此环境中新建对话", "在此環境中建立新對話"],
-  "Prompt actions": ["Prompt-Aktionen", "Acciones del prompt", "プロンプトの操作", "프롬프트 작업", "Ações do prompt", "Действия с промптом", "Дії з промптом", "提示词操作", "提示詞操作"],
   "Provider, model and reasoning": ["Anbieter, Modell und Denkaufwand", "Proveedor, modelo y razonamiento", "プロバイダー、モデル、推論", "공급자, 모델, 추론", "Provedor, modelo e raciocínio", "Провайдер, модель и рассуждение", "Провайдер, модель і міркування", "提供商、模型和推理", "提供者、模型和推理"],
   "Provider, model, and reasoning": ["Anbieter, Modell und Denkaufwand", "Proveedor, modelo y razonamiento", "プロバイダー、モデル、推論", "공급자, 모델, 추론", "Provedor, modelo e raciocínio", "Провайдер, модель и рассуждение", "Провайдер, модель і міркування", "提供商、模型和推理", "提供者、模型和推理"],
   "Send voice input": ["Spracheingabe senden", "Enviar entrada de voz", "音声入力を送信", "음성 입력 보내기", "Отправить голосовой ввод", "Надіслати голосове введення", "发送语音输入", "傳送語音輸入"],

@@ -162,7 +162,7 @@ export function Preview({ checked, update, busy }: Props) {
               <div className="pv-row"><span className="pv-grow">Напишите сообщение…</span>
                 {item("hidePromptCollapse", icon("down"))}</div>
               <div className="pv-row">
-                {item("hidePromptPlus", icon("plus"))}
+                <span className="pv-item" aria-hidden="true">{icon("plus")}</span>
                 {item("hidePromptProviderIcon", icon("spark"))}
                 {item("hideModelSelector", "Модель ⌄")}
                 {item("hideLowNoneReasoning", "Выкл. · Низкое")}

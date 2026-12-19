@@ -246,12 +246,6 @@ export const AREAS: readonly { title: string; rules: readonly Rule[] }[] = [
         selectors: ['button[aria-label="Collapse prompt box"]'],
       },
       {
-        key: "hidePromptPlus",
-        label: "Скрывать кнопку «+»",
-        description: "Убирает меню дополнительных действий в поле ввода.",
-        selectors: ['[data-promptbox-action-row] button[aria-label="Prompt actions"]'],
-      },
-      {
         key: "hideModelSelector",
         label: "Скрывать выбор модели",
         description: "Убирает меню провайдера и модели, не меняя выбор.",
